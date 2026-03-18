@@ -1,0 +1,7 @@
+AJAX = Asynchronous JavaScript and XML
+CSS  =  Cascading Style Sheet
+HTML = HyperText Markup Language
+PHP  =  HyperText Preprocessor
+SQL  =  Structured Query Language
+SVG  =  Scalable Vector Graphics
+XML  =  Extensible Markup Language

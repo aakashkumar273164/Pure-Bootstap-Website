@@ -1,0 +1,8 @@
+r  => Read Mode
+w  => Write Mode
+a  => Append Mode
+x  => Crete Mode
+r+ => Read and Write Mode
+w+ => Write and Read Mode
+a+ => Append and Read Mode
+x+ => Create Read and Write Mode
